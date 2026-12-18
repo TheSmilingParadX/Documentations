@@ -1,0 +1,145 @@
+/* ---------- Theme ---------- */
+:root {
+    --bg: #170005;
+    --text: #d6d6d6;
+    --cyan: #69e6f8;
+    --yellow: #f3e600;
+    --red: #ff003c;
+
+    --column: 44rem;     /* width of the text column */
+    --wide: 900px;       /* max width of images that break out of it */
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 500 1.2rem/1.65 "Rajdhani", system-ui, sans-serif;
+}
+
+.page {
+    max-width: var(--column);
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+/* ---------- Text ---------- */
+h1 {
+    margin: 0 0 0.25rem;
+    color: var(--cyan);
+    font-size: clamp(1.9rem, 6vw, 2.6rem);
+    line-height: 1.15;
+}
+
+p {
+    margin: 0 0 1.25rem;
+}
+
+.byline {
+    text-align: right;
+    color: var(--cyan);
+    font-weight: 700;
+    font-style: italic;
+}
+
+.notice {
+    text-align: center;
+    color: var(--cyan);
+    font-weight: 700;
+}
+
+strong {
+    color: var(--cyan);
+    font-weight: 700;
+}
+
+em {
+    font-weight: 400;
+}
+
+a {
+    color: var(--red);
+    font-weight: 700;
+}
+
+hr {
+    margin: 2.5rem 0;
+    border: 0;
+    border-top: 2px dashed var(--yellow);
+}
+
+ul {
+    margin: 0 0 1.25rem;
+    padding-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.4rem;
+}
+
+/* ---------- Callout box ---------- */
+.callout {
+    margin: 1.75rem 0;
+    padding: 1rem 1.25rem;
+    border: 4px solid var(--red);
+    color: var(--yellow);
+    font-weight: 700;
+}
+
+.callout em {
+    color: var(--yellow);
+}
+
+.callout em.term {
+    color: var(--cyan);
+}
+
+/* ---------- Images ---------- */
+/* .wide breaks out of the text column and stays centered on the page.
+   Use it on a single <figure> or on a .row holding several figures. */
+.wide {
+    width: min(var(--wide), calc(100vw - 2rem));
+    margin: 2rem 0;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+figure {
+    margin: 0;
+    border: 3px solid var(--red);
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Several images side by side */
+.row {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.row > figure {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+.placeholder {
+    text-align: center;
+}

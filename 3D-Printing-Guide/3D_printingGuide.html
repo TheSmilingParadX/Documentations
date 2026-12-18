@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>A Quick-Start Guide to 3D Printing in ART-106</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+        <main class="page">
+
+                <h1>A Quick-Start Guide to 3D Printing in ART-106…</h1>
+                <p class="byline">… by Thierry Tran (106 Alum &amp; Fall 2026 Teaching Assistant)</p>
+
+                <hr>
+                <p class="notice">DISCLAIMER: RED TEXT = LINKS.</p>
+                <hr>
+
+                <p>So you want to know how to <strong>3D print</strong>? I mean, you must have noticed by now that there
+                        are two
+                        very conspicuous black boxes on one end of the lab, right? And you’re in
+                        <strong>ART-106</strong>!?
+                </p>
+                <p>If you are all of the above, then you have come to the right place.</p>
+                <p>Assuming you are now in the part of the semester where you are required to make semi-professional
+                        enclosures
+                        and objects for your projects, I am here to teach that to you.</p>
+                <p>But enough talk; let us get to why you are here in the first place!</p>
+
+                <hr>
+
+                <p>Before we get to the nitty-gritty, I need to explain the WHAT of 3D printing. <strong>What is
+                                WHAT?</strong>
+                        It is not an abbreviation, if that is what you are thinking.</p>
+                <p>Below is the official definition of 3D printing by
+                        <a href="https://www.merriam-webster.com/dictionary/3D%20printing">Merriam-Webster</a>:
+                </p>
+
+                <aside class="callout">
+                        <strong>3D printing</strong>, also known as <strong>additive manufacturing</strong>, is the
+                        manufacturing of
+                        solid objects by the deposition of layers of material (<em>such as</em> <em
+                                class="term">plastic</em>) in
+                        accordance with specifications that are stored and displayed in electronic form as a
+                        <strong>digital model</strong>.
+                </aside>
+
+                <p>Instead of carving away from a solid block (<em>subtractive manufacturing</em>) or forcing material
+                        into a
+                        mold (<em>injection molding</em>), it places or fuses material only where the part needs it.</p>
+                <p>Then we have the two types of 3D printing: <strong>FDM</strong> (<em>fused deposition modeling</em>)
+                        and
+                        <strong>SLA</strong> (<em>stereolithography</em>).
+                </p>
+                <p><strong>SLA printing</strong> is commonly referred to as <strong>resin printing</strong>, and it uses
+                        light to
+                        cure liquid resin for ultra-fine detail and smooth finishes. We do not have that here in the
+                        lab. Instead,
+                        you will primarily be using FDM printers for most of the semester. In fact, the two black boxes
+                        I have
+                        mentioned earlier are FDM printers, specifically called the
+                        <a
+                                href="https://www.amazon.com/dp/B0CH4RG161?plpRedirect=mhFallback&amp;ref=clp_hp_h_pc&amp;th=1">Flashforge
+                                Adventurer 5M Pro</a>.
+                </p>
+
+                <hr>
+
+                <p>For this class, you will be required to use a CAD tool known as
+                        <a href="https://www.tinkercad.com">Tinkercad</a>. Upon entering the site, you might notice how
+                        “kiddy” the
+                        tool looks. That is because it <em>is</em> meant for K-12 children. Alternatively, you can use
+                        <strong>Blender</strong> to create your models, but for this class, <strong>Tinkercad</strong>
+                        is
+                        unfortunately the way to go.
+                </p>
+                <p>Start by creating an account (<em>ignore the fact that it says you are creating an Autodesk account;
+                                Autodesk,
+                                which owns AutoCAD, also owns, unsurprisingly, Tinkercad</em>) —
+                        <strong>be sure to create a PERSONAL account</strong>, as Educator accounts require credentials
+                        while Student
+                        accounts require a class code.
+                        <strong>If you already have an account, then simply log into your account.</strong>
+                </p>
+                <p>Once you get to the <strong>Dashboard</strong>, you may start a new project. Go to the top-right
+                        corner of the
+                        page, and right next to your profile picture is the <strong>Create</strong> button. Click on it,
+                        and then
+                        click on <strong>3D Design</strong>.</p>
+
+                <figure class="wide">
+                        <img src="images/image3.png" alt="The Create button on the Tinkercad dashboard">
+                </figure>
+
+                <p>You should now see a randomly named 3D workspace with a library of shapes and objects on the right.
+                        <strong>Left-click to select, right-click to rotate your camera, and middle-click to pan your
+                                camera.</strong> The image I have included below shows what you will be left-clicking on
+                        most of the
+                        time.
+                </p>
+
+                <figure class="wide">
+                        <img src="images/image1.png" alt="The Tinkercad workspace and shape library">
+                </figure>
+
+                <p>Traditionally within ART-106, you are going to start with making a <strong>custom keycap</strong> for
+                        one of
+                        your buttons. Obviously, you are required to make two designs for two buttons, but for the sake
+                        of
+                        simplicity, I will demonstrate how to make your first.</p>
+                <p><strong>Steve</strong> should have given you a keycap template STL file. If you have not already done
+                        so,
+                        <strong>download the file</strong>. Then press <strong>Import</strong> in the top-right corner
+                        of the
+                        workspace, which allows you to either <strong>select the file from your folder</strong> or
+                        <strong>drag and drop</strong> the file directly into the box.
+                </p>
+
+                <figure class="wide">
+                        <img src="images/image2.png" alt="The Tinkercad import dialog">
+                </figure>
+
+                <p>Then you should see some settings the moment you choose a file. <strong>LEAVE IT IN
+                                MILLIMETERS!!!</strong>
+                        Even in the US, the metric system (<em>sorry, freedom units lovers</em> ¯\(ツ)/¯) is the de facto
+                        standard
+                        when it comes to 3D printing. Hit the blue button that says Import, and boom, you got an object
+                        on your
+                        workplane.</p>
+                <p>Select and reorient the keycap template if it is not in the right orientation, then click on
+                        <strong>Drop to Workplane</strong> in the top-right corner or simply <strong>press D</strong> if
+                        it is
+                        floating in the air.
+                </p>
+                <p>Now, we get to the fun part! There are many avenues of customization that I cannot discuss in full,
+                        but I can
+                        talk about the few common ones. You can (<em>remember that you are using <strong>MERGE</strong>
+                                for most of what you are doing</em>):</p>
+                <ul>
+                        <li>Add and merge another shape on top of the keycap.</li>
+                        <li>Add and merge a hole/transparent variant of a shape to cut into the keycap.</li>
+                        <li>Turn an image into an SVG file, and then import that into the workplane to add and merge a
+                                custom design
+                                to the keycap.</li>
+                </ul>
+
+                <div class="wide row">
+                        <figure><img src="images/image4.png" alt=""></figure>
+                        <figure><img src="images/image5.png" alt=""></figure>
+                        <figure><img src="images/image6.png" alt=""></figure>
+                </div>
+
+                <aside class="callout">
+                        FUN FACT: <strong>Adding more material</strong> to the object you plan to print means you are
+                        going to have a
+                        <strong>longer print time</strong>.
+                </aside>
+
+                <p>When you are done with customizing your keycaps (<em>reminder: you are making at least TWO keycap
+                                designs</em>), we can now move on to slicing your keycaps.</p>
+
+                <hr>
+
+                <aside class="callout">
+                        <strong>3D printing slicing</strong> is the process of turning a <strong>3D model</strong>
+                        (<em>like an</em> <em class="term">STL</em> <em>or</em> <em class="term">OBJ</em> <em>file</em>)
+                        into thin
+                        horizontal layers and machine instructions — usually <strong>G-code</strong> — that tell a
+                        printer where to
+                        go, how fast it should go, and when to extrude/cure material.
+                </aside>
+
+                <p>We are now going to export your models and slice them into instructions for the 3D printer. However,
+                        you are
+                        going to need <strong>3D printing slicer software</strong>.</p>
+                <p>Now, this is where a split is going to happen. Normally, you are required to download
+                        <a href="https://www.flashforge.com/pages/software-flashprint">FlashPrint 5</a>, which is the
+                        intended
+                        slicer for Flashforge printers. BUT there are issues with this now.
+                </p>
+                <p>For starters, FlashPrint 5 no longer works for Mac users, so Flashforge stopped its development for
+                        Apple
+                        devices. Furthermore, for whatever odd reason, FlashPrint 5 also no longer works for some
+                        Windows users,
+                        including myself (<em>only on my laptop, though</em>).</p>
+                <p>So far, the best recommended alternative is <a href="https://www.orcaslicer.com/">OrcaSlicer</a>,
+                        which is a
+                        free, open-source slicer for 3D FDM printers.</p>
+                <p>With that in mind, I will be demonstrating how to use both, even though OrcaSlicer is the standard
+                        and my go-to nowadays. If
+                        you have not already done so, click on either FlashPrint 5 or OrcaSlicer to download. Once you
+                        are finished with installing your slicer of choice, then proceed with setting it up.</p>
+
+                <aside class="callout">
+                        Unfortunately, since I have already done setting up both FlashPrint 5 and OrcaSlicer, I do not
+                        any example pictures to help with setup, so you would have to follow along via reading my
+                        instructions.
+                </aside>
+
+                <p>For FlashPrint 5, you are prompted to select the machine type you are using. Obviously, this would be
+                        the <strong>Adventurer 5M Pro</strong>.</p>
+                <p>For OrcaSlicer, you are prompted with a setup wizard saying. I highly recommend you to press
+                        <strong>Get Started</strong>; this part of the guide is non-negotiable. Then, you are prompted
+                        to <strong>select your login region</strong>. For obvious reasons, this is where you are to
+                        select <strong>North America</strong> and move on. When you see <strong>Printer
+                                Selection</strong>, search up <strong>Adventurer 5M Pro</strong> and select it. If for
+                        some reason OrcaSlicer wants you select a specific nozzle size, then go for the <strong>0.4
+                                mm</strong> nozzle. The very next screen will allow you to select filament types;
+                        <strong>simply ignore and hit next</strong>. Heck, I suggest you to move on for the next two
+                        screens as well.
+                </p>
+                <p>Congratualations, you successfully installed your first slicer! Now, let's move back to exporting
+                        your print, shall we?</p>
+                <hr>
+
+                <p>Going back to Tinkercad, we are going to <strong>export your object</strong>. I hope you don't have
+                        the object permanence of a frog and know where the Export button is. If there are more than one
+                        objects on the workplane, and you only wanted to export ONE, then simply <strong>select the
+                                object and the hit Export</strong>. Under the 3D Print, there are options for OBJ,
+                        <strong>STL</strong>, and GLTF, and based on the only file type that's been highlighted, you
+                        know exactly what you should choose.</p>
+
+                <figure class="wide">
+                        <img src="images/image7.png" alt="">
+                </figure>
+
+                <p>Move back to your slicer of choice. In FlashPrint 5, go to the top-left corner and hit <strong>File
+                                -> Load File...</strong> In OrcaSlicer, go to the top-left corner and hit <strong>File
+                                -> Import -> Import 3MF/STL/SETEP/SVG/OBJ/AMF...</strong></p>
+
+                <div class="wide row">
+                        <figure><img src="images/image8.png" alt=""></figure>
+                        <figure><img src="images/image9.png" alt=""></figure>
+                </div>
+
+                <aside class="callout">
+                        When it comes to adding supports, keep in mind with what type of supports you are adding. There are two types of supports: <strong>Normal/Wall</strong> and <strong>Tree/Branch</strong>.
+                        <br> <br>
+                        You use <strong>Normal</strong> supports for:
+                        <ul>
+                                <li>Large, flat overhangs.</li>
+                                <li>Functional/mechanical parts.</li>
+                                <li>Tightly enclosed spots.</li>
+                        </ul>
+                        You use <strong>Tree</strong> supports for:
+                        <ul>
+                                <li>Figurines.</li>
+                                <li>Curved geometry.</li>
+                                <li>Hard-to-reach overhangs.</li>
+                        </ul>
+                </aside>
+
+                <p></p>
+        </main>
+</body>
+
+</html>
